@@ -230,17 +230,17 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 - Facilitated constructive peer feedback to enhance the quality of master students' written work
 
 # 💡 Academic Services
-- **Early Career Editorial Board Member**: Carbon Footprints (2026–2028).
-- **Peer-reviewed Journal Article Reviewer**: Nature Food (2025).
-- **Conference Parallel Session Chair and Discussant**: The 29th Annual Conference of the EAERE (2024).
-- **Conference Co-organiser**: The 6th and 7th Sino-Dutch AGD Symposiums (2022-2023).
-- **Conference Paper Reviewer**: The XVIII European EAAE Congress (2025).
-- **Conference Abstract Reviewer**: The 2024, 2025, and 2026 AAEA Annual Meetings (2024-2026).
+- **Early Career Editorial Board Member**: Carbon Footprints (2026–2028)
+- **Peer-reviewed Journal Article Reviewer**: Nature Food (2025)
+- **Conference Parallel Session Chair and Discussant**: The 29th Annual Conference of the EAERE (2024)
+- **Conference Co-organiser**: The 6th and 7th Sino-Dutch AGD Symposiums (2022-2023)
+- **Conference Paper Reviewer**: The XVIII European EAAE Congress (2025)
+- **Conference Abstract Reviewer**: The 2024, 2025, and 2026 AAEA Annual Meetings (2024-2026)
 
 # 💻 Skills
-- **Programming**: General Algebraic Modeling System (GAMS, advanced, e.g. model establishment), General Equilibrium Modelling PACKage (GEMPACK, intermediate), and R (intermediate)
+- **Programming**: General Algebraic Modeling System (GAMS, advanced, e.g. model establishment), General Equilibrium Modelling PACKage (GEMPACK, intermediate), Python (intermediate), and R (intermediate)
 - **Modelling**: Applied general equilibrium (AGE) modelling, life cycle assessment (LCA), input-output (I-O) analysis, material flow analysis (MFA), and meta-analysis
-- **Software**: ArcGIS, Simapro, Github, Latex, and Microsoft Office
+- **Software**: ArcGIS, SimaPro, GitHub, LaTex, and Microsoft Office
 - **Languages**: Chinese (Native), English (Strong reading, writing, and speaking competencies), IELTS score (7.0)
 
 # 👧 Professional Association Memberships
