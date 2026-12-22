@@ -155,7 +155,7 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
    
 # 📜 Working Papers
 ***<sup>&#35;</sup> equal contribution; <sup>&#42;</sup> corresponding author***
-- **Long, W.**, Zhu, X.<sup>&#42;</sup>, Hou, Y.<sup>&#42;</sup>, Peña-Lévano, L. M., Garcia‐Covarrubias L., Boy, K.-F. (2026). **Trade-induced land-use change can undermine the global climate benefits of China’s dietary and afforestation policies**. *[Full paper available upon request] (submitted)*.
+- **Long, W.**, Zhu, X.<sup>&#42;</sup>, Hou, Y.<sup>&#42;</sup>, Peña-Lévano, L. M., Garcia‐Covarrubias L., Boy, K.-F. (2026). **Trade-induced land-use change may undermine the global climate benefits of China’s dietary and afforestation policies**. *[Full paper available upon request] (submitted)*.
 - Lan, Y.<sup>#</sup>, **Long, W.<sup>#</sup>**, Zamani, O., Chai, L., Zhuang, M., Fu, B., Yang, Y., Liu, G.G., Xie, Y.<sup>&#42;</sup> & Dai, H.<sup>&#42;</sup> (2026). **Joint fertilizer and food trade disruptions at the Strait of Hormuz amplify global food insecurity**. *[Full paper available upon request] (submitted)*.        
 
 # 💬 Conference Presentations
