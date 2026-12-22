@@ -2,13 +2,12 @@ name: Get Citation Data
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 8 * * *"
   push:
     branches: [main]
     paths:
       - ".github/workflows/google_scholar_crawler.yaml"
-      - "google_scholar_crawler/main.py"
-  schedule:
-    - cron: "17 8 * * *"
 
 permissions:
   contents: write
@@ -18,37 +17,95 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
+
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
         with:
-          python-version: "3.11"
-      - name: Initialize dated snapshot or refresh from Google Scholar
+          ref: google-scholar-stats
+
+      - name: Fetch Google Scholar citations
         env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+
         run: |
-          : "${GOOGLE_SCHOLAR_ID:?Set the GOOGLE_SCHOLAR_ID repository secret}"
-          python -m pip install requests beautifulsoup4
-          if [[ "$GITHUB_EVENT_NAME" == "push" ]] && ! git ls-remote --exit-code --heads origin google-scholar-stats; then
-            export INITIALIZE_STATS=true
-          fi
-          python google_scholar_crawler/main.py
-          mv results "$RUNNER_TEMP/stats"
-      - name: Publish citations
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          from urllib.parse import urlencode
+          from urllib.request import urlopen
+          from urllib.error import HTTPError
+          from zoneinfo import ZoneInfo
+
+          key = os.environ["SERPAPI_KEY"].strip()
+          uid = os.environ["GOOGLE_SCHOLAR_ID"].strip()
+
+          if not key or uid != "ykye0_QAAAAJ":
+              raise SystemExit("Check SERPAPI_KEY and GOOGLE_SCHOLAR_ID")
+
+          params = urlencode({
+              "engine": "google_scholar_author",
+              "author_id": uid,
+              "hl": "en",
+              "api_key": key
+          })
+
+          try:
+              with urlopen("https://serpapi.com/search.json?" + params, timeout=90) as r:
+                  data = json.load(r)
+          except HTTPError as e:
+              raise SystemExit(f"SerpApi HTTP {e.code}. Check API key and quota.")
+          except Exception:
+              raise SystemExit("SerpApi request failed. Previous data retained.")
+
+          if data.get("error") or data.get("search_parameters", {}).get("author_id") != uid:
+              raise SystemExit("Invalid author response. Previous data retained.")
+
+          table = data.get("cited_by", {}).get("table", [])
+          metrics = {k: v.get("all") for row in table for k, v in row.items()}
+          total = metrics.get("citations")
+
+          if type(total) is not int or total <= 0:
+              raise SystemExit("Missing or invalid citation count. Previous data retained.")
+
+          now = datetime.now(ZoneInfo("Asia/Shanghai"))
+          date = f"{now:%b} {now.day}, {now.year}"
+
+          stats = {
+              "citedby": total,
+              "updated": now.isoformat(),
+              "source": "Google Scholar via SerpApi",
+              "publications": {}
+          }
+
+          for field, keys in [("hindex", ("h_index", "indice_h")),
+                              ("i10index", ("i10_index", "indice_i10"))]:
+              for k in keys:
+                  if type(metrics.get(k)) is int:
+                      stats[field] = metrics[k]
+                      break
+
+          badge = {
+              "schemaVersion": 1,
+              "label": "citations",
+              "message": f"{total} · {date}"
+          }
+
+          for file, value in [("gs_data.json", stats), ("gs_data_shieldsio.json", badge)]:
+              Path(file).write_text(json.dumps(value, ensure_ascii=False), encoding="utf-8")
+
+          print(badge["message"])
+          PY
+
+      - name: Publish citation badge
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin google-scholar-stats; then
-            git fetch origin google-scholar-stats
-            git switch -c google-scholar-stats FETCH_HEAD
-          else
-            git switch --orphan google-scholar-stats
-          fi
-          cp "$RUNNER_TEMP/stats/"*.json .
           git add gs_data.json gs_data_shieldsio.json
           git diff --cached --quiet && exit 0
-          git commit -m "Update Google Scholar citations"
+          git commit -m "Update Google Scholar citations and date"
           git push origin HEAD:google-scholar-stats
