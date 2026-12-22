@@ -189,7 +189,7 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 - *2023/12 – 2028/11:* Key Projects of National Key Research and Development Program of the Ministry of Science and Technology of China (MOST), Impacts of Compound Climate Extremes on Natural and Socioeconomic Systems in the Yangtze River Basin (RMB 985,000; Key Team Member)
 
 # 🏆 Grants and Awards
-- *2026.08:* [China Postdoctoral Science Foundation General Grant](https://www.chinapostdoctor.org.cn/article?inid=4dc3d6ca-fb53-46e6-a321-1a733aec1f8e&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9) (CNY 80,000; PI)
+- *2026.11:* [China Postdoctoral Science Foundation General Grant](https://www.chinapostdoctor.org.cn/article?inid=4dc3d6ca-fb53-46e6-a321-1a733aec1f8e&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9) (CNY 80,000; PI)
 - *2026.06:* [The First Place Best Paper Award](https://www.linkedin.com/feed/update/urn:li:activity:7475515360184664064/) at the IFAMA 2026 World Conference (1st out of 440+ papers)
 - *2025.12:* [Boya Postdoctoral Fellowship](https://postdocs.pku.edu.cn/tzgg/23e7ff5c7223496eb014f454d49c43db.htm) at Peking University (380 fellowships each year)
 - *2024.07*: [Junior Researcher Grant](https://www.wur.nl/en/education-programmes/phd-programme/graduate-schools/wageningen-school-of-social-sciences/phd-candidates/phd-grants.htm) from WASS for the four-month research at the University of California, Davis (EUR 4,000; PI)
