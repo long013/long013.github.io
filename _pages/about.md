@@ -10,7 +10,7 @@ redirect_from:
 
 {% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-<style>#total_cit:empty + img { display: none; }</style>
+<style>#total_cit:empty + img, #total_cit:not(:empty) ~ .citation-fallback { display: none; }</style>
 
 Welcome to my personal website!😊 You can reach me at weitong.long@outlook.com or weitong.long@pku.edu.cn 📧. You can find my [full](assets/Weitong_Long_CV_Full.pdf) and [efficient](assets/Weitong_Long_CV.pdf) Curriculum Vitae here. You can find my Curriculum Vitae in [Chinese](assets/龙维桐_简历.pdf) here. 
 For a full list of my publications, please check [Google Scholar](https://scholar.google.com/citations?user=ykye0_QAAAAJ&hl). 
@@ -101,7 +101,7 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 
 # 📝 Publications
 ***<sup>&#35;</sup> equal contribution; <sup>&#42;</sup> corresponding author*** <br>
-⭐ <a href="https://scholar.google.com/citations?user=ykye0_QAAAAJ" target="_blank" rel="noopener"><strong>Google Scholar</strong> <span id="total_cit" hidden></span><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&amp;logo=Google%20Scholar&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations" alt="Google Scholar citations" style="vertical-align: middle;"></a>
+⭐ <a href="https://scholar.google.com/citations?user=ykye0_QAAAAJ" target="_blank" rel="noopener"><strong>Google Scholar</strong> <span id="total_cit" hidden></span><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&amp;logo=Google%20Scholar&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations" alt="Google Scholar citations" style="vertical-align: middle;"><span class="citation-fallback" style="font-size: 0.85em; background: #e5f2ff; color: #23445c; padding: 2px 6px; border-radius: 3px;">437 citations · 2026-12-22</span></a>
 
 1️⃣**Peer-Reviewed Journal Articles (First Author):**   
 

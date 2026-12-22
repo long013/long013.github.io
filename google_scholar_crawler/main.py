@@ -55,8 +55,21 @@ def get_profile():
 
 
 if __name__ == "__main__":
-    author = get_profile()
-    badge = {"schemaVersion": 1, "label": "citations", "message": str(author["citedby"])}
+    # A dated, owner-verified baseline is used only to initialize an empty branch.
+    if os.getenv("INITIALIZE_STATS") == "true":
+        author = {
+            "citedby": 437, "hindex": 9, "i10index": 9, "publications": {},
+            "updated": "2026-12-22", "source": "Google Scholar (manually verified)",
+        }
+        print("Initializing the badge from the verified 2026-12-22 snapshot.")
+    else:
+        author = get_profile()
+        author["source"] = "Google Scholar (automatic)"
+    badge = {
+        "schemaVersion": 1,
+        "label": "citations",
+        "message": f"{author['citedby']} · {author['updated'][:10]}",
+    }
     results = Path("results")
     results.mkdir(exist_ok=True)
     for filename, data in (("gs_data.json", author), ("gs_data_shieldsio.json", badge)):

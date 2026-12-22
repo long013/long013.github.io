@@ -26,12 +26,15 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
-      - name: Read Google Scholar
+      - name: Initialize dated snapshot or refresh from Google Scholar
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
         run: |
           : "${GOOGLE_SCHOLAR_ID:?Set the GOOGLE_SCHOLAR_ID repository secret}"
           python -m pip install requests beautifulsoup4
+          if [[ "$GITHUB_EVENT_NAME" == "push" ]] && ! git ls-remote --exit-code --heads origin google-scholar-stats; then
+            export INITIALIZE_STATS=true
+          fi
           python google_scholar_crawler/main.py
           mv results "$RUNNER_TEMP/stats"
       - name: Publish citations
