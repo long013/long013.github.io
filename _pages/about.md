@@ -184,6 +184,10 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 - **Long, W.<sup>*</sup>**, Zhu, X., Weikard, H.P., Oenema, O., Hou, Y. (06/2023). Exploring options for sustainable food systems in China: An integrated environmental-economic modelling approach. An oral presentation delivered at the **EconMonday Weekly Lunch seminar**, Wageningen University & Research, Wageningen, the Netherlands.
 - **Long, W.<sup>*</sup>**, Zhu, X., Weikard, H.P., Oenema, O., Hou, Y. (11/2022). The global environmental consequences of adjustments in the food systems in China. An oral presentation delivered at the **EconMonday Weekly Lunch seminar**, Wageningen University & Research, Wageningen, the Netherlands.
 
+# 👩🏻‍💻 Research Projects
+- *2026/03 – 2029/02:* International Cooperation Project of National Key Research and Development Program of China of the Ministry of Science and Technology of China (MOST), Research on China’s Carbon-Neutrality Transition Pathways Considering Equity of Climate Responsibility and Sustainable Development (RMB 700,000; Key Team Member)
+- *2023/12 – 2028/11:* Key Projects of National Key Research and Development Program of the Ministry of Science and Technology of China (MOST), Impacts of Compound Climate Extremes on Natural and Socioeconomic Systems in the Yangtze River Basin (RMB 985,000; Key Team Member)
+
 # 🏆 Grants and Awards
 - *2026.08:* [China Postdoctoral Science Foundation General Grant](https://www.chinapostdoctor.org.cn/article?inid=4dc3d6ca-fb53-46e6-a321-1a733aec1f8e&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9) from China Postdoctoral Science Foundation [No. 2026M800157] (RMB 80,000; PI)
 - *2026.06:* [The First Place Best Paper Award](https://www.linkedin.com/feed/update/urn:li:activity:7475515360184664064/) at the IFAMA 2026 World Conference (1st out of 440+ papers)
