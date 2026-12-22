@@ -184,7 +184,7 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 - **Long, W.<sup>*</sup>**, Zhu, X., Weikard, H.P., Oenema, O., Hou, Y. (06/2023). Exploring options for sustainable food systems in China: An integrated environmental-economic modelling approach. An oral presentation delivered at the **EconMonday Weekly Lunch seminar**, Wageningen University & Research, Wageningen, the Netherlands.
 - **Long, W.<sup>*</sup>**, Zhu, X., Weikard, H.P., Oenema, O., Hou, Y. (11/2022). The global environmental consequences of adjustments in the food systems in China. An oral presentation delivered at the **EconMonday Weekly Lunch seminar**, Wageningen University & Research, Wageningen, the Netherlands.
 
-# 👩🏻‍💻 Research Projects
+# 📊 Research Projects
 - *2026/03 – 2029/02:* International Cooperation Project of National Key Research and Development Program of China of the Ministry of Science and Technology of China (MOST), Research on China’s Carbon-Neutrality Transition Pathways Considering Equity of Climate Responsibility and Sustainable Development (RMB 700,000; Key Team Member)
 - *2023/12 – 2028/11:* Key Projects of National Key Research and Development Program of the Ministry of Science and Technology of China (MOST), Impacts of Compound Climate Extremes on Natural and Socioeconomic Systems in the Yangtze River Basin (RMB 985,000; Key Team Member)
 
@@ -243,14 +243,14 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 - **Software**: ArcGIS, SimaPro, GitHub, LaTex, and Microsoft Office
 - **Languages**: Chinese (Native), English (Strong reading, writing, and speaking competencies), IELTS score (7.0)
 
-# 👧 Professional Association Memberships
+# 🤝 Professional Association Memberships
 - [American Economic Association (AEA)](https://www.aeaweb.org/)
 - [Agricultural & Applied Economics Association (AAEA)](https://www.aaea.org/)
 - [Association of Environmental and Resource Economists (AERE)](https://www.aere.org/)
 - [European Economic Association (EEA)](https://eeassoc.org/)
 - [European Association of Agricultural Economists (EAAE)](https://eaae.org/)
 - [European Association of Environmental and Resource Economists (EAERE)](https://www.eaere.org/)
-- [American Geosciences Union (AGU)](https://www.agu.org/)
+- [American Geophysical Union (AGU)](https://www.agu.org/)
 - [European Geosciences Union (EGU)](https://www.egu.eu/)
 - [International Society for Industrial Ecology (ISIE)](https://is4ie.org/)
 - [Global Trade Analysis Project (GTAP) Network](https://www.gtap.agecon.purdue.edu/)
