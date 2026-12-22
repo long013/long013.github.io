@@ -1,38 +1,64 @@
-from scholarly import scholarly
+"""Read the public Google Scholar profile once and publish its citation counts."""
 import json
-from datetime import datetime, timezone
 import os
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
 
-author = scholarly.search_author_id(
-    os.environ['GOOGLE_SCHOLAR_ID'].strip()
-)
+import requests
+from bs4 import BeautifulSoup
 
-scholarly.fill(
-    author,
-    sections=['basics', 'indices', 'counts', 'publications']
-)
 
-citations = author.get('citedby')
-if not isinstance(citations, int) or citations < 0:
-    raise ValueError('Google Scholar did not return a valid citation total')
+def get_profile():
+    scholar_id = os.environ["GOOGLE_SCHOLAR_ID"].strip()
+    if not re.fullmatch(r"[A-Za-z0-9_-]{12}", scholar_id):
+        raise ValueError("GOOGLE_SCHOLAR_ID must contain only the 12-character author ID")
+    response = requests.get(
+        "https://scholar.google.com/citations",
+        params={"user": scholar_id, "hl": "en", "pagesize": 100},
+        timeout=25,
+    )
+    if response.status_code != 200:
+        raise RuntimeError(f"Google Scholar returned HTTP {response.status_code}")
+    page = BeautifulSoup(response.content, "html.parser")
+    cells = page.select("#gsc_rsb_st td.gsc_rsb_std")
+    if not page.select_one("#gsc_prf_in") or len(cells) < 6:
+        raise ValueError("Google Scholar did not return a public profile with citation metrics")
 
-author['updated'] = datetime.now(timezone.utc).isoformat()
+    def metric(index):
+        text = cells[index].get_text(strip=True).replace(",", "")
+        if not text.isdecimal():
+            raise ValueError("Invalid Google Scholar metric")
+        return int(text)
 
-author['publications'] = {
-    v['author_pub_id']: v
-    for v in author['publications']
-}
+    publications = {}
+    for row in page.select("tr.gsc_a_tr"):
+        link = row.select_one("a.gsc_a_at[href]")
+        count = row.select_one("td.gsc_a_c")
+        if not link or not count:
+            continue
+        query = parse_qs(urlparse(link["href"]).query)
+        paper_id = query.get("citation_for_view", [""])[0]
+        value = count.get_text(strip=True).replace(",", "") or "0"
+        if paper_id.startswith(scholar_id + ":") and value.isdecimal():
+            publications[paper_id] = {"num_citations": int(value)}
 
-os.makedirs('results', exist_ok=True)
+    return {
+        "name": page.select_one("#gsc_prf_in").get_text(strip=True),
+        "citedby": metric(0),
+        "hindex": metric(2),
+        "i10index": metric(4),
+        "publications": publications,
+        "updated": datetime.now(timezone.utc).isoformat(),
+    }
 
-with open('results/gs_data.json', 'w', encoding='utf-8') as outfile:
-    json.dump(author, outfile, ensure_ascii=False)
 
-shieldio_data = {
-    "schemaVersion": 1,
-    "label": "citations",
-    "message": str(citations)
-}
-
-with open('results/gs_data_shieldsio.json', 'w') as outfile:
-    json.dump(shieldio_data, outfile, ensure_ascii=False)
+if __name__ == "__main__":
+    author = get_profile()
+    badge = {"schemaVersion": 1, "label": "citations", "message": str(author["citedby"])}
+    results = Path("results")
+    results.mkdir(exist_ok=True)
+    for filename, data in (("gs_data.json", author), ("gs_data_shieldsio.json", badge)):
+        (results / filename).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    print(f"Total Google Scholar citations: {author['citedby']}")

@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: scholar-citations
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,7 +31,7 @@ jobs:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
         run: |
           : "${GOOGLE_SCHOLAR_ID:?Set the GOOGLE_SCHOLAR_ID repository secret}"
-          python -m pip install scholarly==1.7.11 httpx==0.27.2 bibtexparser==1.4.3
+          python -m pip install requests beautifulsoup4
           python google_scholar_crawler/main.py
           mv results "$RUNNER_TEMP/stats"
       - name: Publish citations
