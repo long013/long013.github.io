@@ -189,14 +189,14 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 - *2023/12 – 2028/11:* Key Projects of National Key Research and Development Program of the Ministry of Science and Technology of China (MOST), Impacts of Compound Climate Extremes on Natural and Socioeconomic Systems in the Yangtze River Basin (RMB 985,000; Key Team Member)
 
 # 🏆 Grants and Awards
-- *2026.08:* [China Postdoctoral Science Foundation General Grant](https://www.chinapostdoctor.org.cn/article?inid=4dc3d6ca-fb53-46e6-a321-1a733aec1f8e&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9) (RMB 80,000; PI)
+- *2026.08:* [China Postdoctoral Science Foundation General Grant](https://www.chinapostdoctor.org.cn/article?inid=4dc3d6ca-fb53-46e6-a321-1a733aec1f8e&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9) (CNY 80,000; PI)
 - *2026.06:* [The First Place Best Paper Award](https://www.linkedin.com/feed/update/urn:li:activity:7475515360184664064/) at the IFAMA 2026 World Conference (1st out of 440+ papers)
 - *2025.12:* [Boya Postdoctoral Fellowship](https://postdocs.pku.edu.cn/tzgg/23e7ff5c7223496eb014f454d49c43db.htm) at Peking University (380 fellowships each year)
-- *2024.07*: [Junior Researcher Grant](https://www.wur.nl/en/education-programmes/phd-programme/graduate-schools/wageningen-school-of-social-sciences/phd-candidates/phd-grants.htm) from WASS for the four-month research at the University of California, Davis (4,000 €; PI)
-- *2023.06*: [Travel Grant](https://www.wur.nl/en/value-creation-cooperation/benefactors/information-for-applicants/leb-foundation.htm) from the LEB Travel Fund to participate in the XVII EAAE Congress (750 €; PI).
-- *2023.02*: Honorarium for co-organising the 6th and 7th Sino-Dutch AGD Symposiums (1,000 €; PI)
-- *2021.02*: Educational backpack from WASS for taking courses and attending conferences (3,500 €; PI)
-- *2020.12*: [Research Grant](https://www.wur.nl/en/education-programmes/phd-programme/agd-phd-program.htm) from the Sino-Dutch AGD Program for data collection at Wageningen University & Research (8,300 €; PI)
+- *2024.07*: [Junior Researcher Grant](https://www.wur.nl/en/education-programmes/phd-programme/graduate-schools/wageningen-school-of-social-sciences/phd-candidates/phd-grants.htm) from WASS for the four-month research at the University of California, Davis (EUR 4,000; PI)
+- *2023.06*: [Travel Grant](https://www.wur.nl/en/value-creation-cooperation/benefactors/information-for-applicants/leb-foundation.htm) from the LEB Travel Fund to participate in the XVII EAAE Congress (EUR 750; PI).
+- *2023.02*: Honorarium for co-organising the 6th and 7th Sino-Dutch AGD Symposiums (EUR 1,000; PI)
+- *2021.02*: Educational backpack from WASS for taking courses and attending conferences (EUR 3,500; PI)
+- *2020.12*: [Research Grant](https://www.wur.nl/en/education-programmes/phd-programme/agd-phd-program.htm) from the Sino-Dutch AGD Program for data collection at Wageningen University & Research (EUR 8,300; PI)
 - *2020.12*: [PhD Full Scholarship](https://www.csc.edu.cn/) from China Scholarship Council (CSC) for PhD study at Wageningen University & Research
 - *2020.08*: [Excellent Master’s Degree Thesis](http://www.cspnf.org.cn/col/col6234/art/2023/art_5b7c45c2a7f94e8db4f02b8eb60191d9.html) from the Chinese Society of Plant Nutrition and Fertiliser Science (Awarded to the Top 1% best master thesis in China)
 - *2019.10*: The First Class Master Academic Scholarship at China Agricultural University (Top 1%)                
