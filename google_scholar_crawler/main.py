@@ -65,10 +65,11 @@ if __name__ == "__main__":
     else:
         author = get_profile()
         author["source"] = "Google Scholar (automatic)"
+    updated = datetime.fromisoformat(author["updated"])
     badge = {
         "schemaVersion": 1,
         "label": "citations",
-        "message": f"{author['citedby']} · {author['updated'][:10]}",
+        "message": f"{author['citedby']} · {updated:%b} {updated.day}, {updated:%Y}",
     }
     results = Path("results")
     results.mkdir(exist_ok=True)
