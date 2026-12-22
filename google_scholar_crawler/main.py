@@ -1,10 +1,10 @@
 from scholarly import scholarly
 import json
-from datetime import datetime
+from datetime import datetime, timezone
 import os
 
 author = scholarly.search_author_id(
-    os.environ['GOOGLE_SCHOLAR_ID']
+    os.environ['GOOGLE_SCHOLAR_ID'].strip()
 )
 
 scholarly.fill(
@@ -12,7 +12,11 @@ scholarly.fill(
     sections=['basics', 'indices', 'counts', 'publications']
 )
 
-author['updated'] = str(datetime.now())
+citations = author.get('citedby')
+if not isinstance(citations, int) or citations < 0:
+    raise ValueError('Google Scholar did not return a valid citation total')
+
+author['updated'] = datetime.now(timezone.utc).isoformat()
 
 author['publications'] = {
     v['author_pub_id']: v
@@ -27,7 +31,7 @@ with open('results/gs_data.json', 'w', encoding='utf-8') as outfile:
 shieldio_data = {
     "schemaVersion": 1,
     "label": "citations",
-    "message": str(author['citedby'])
+    "message": str(citations)
 }
 
 with open('results/gs_data_shieldsio.json', 'w') as outfile:
