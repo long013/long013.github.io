@@ -101,7 +101,7 @@ Recently, I was awarded the [Boya Postdoctoral Fellowship](https://postdocs.pku.
 
 # 📝 Publications
 ***<sup>&#35;</sup> equal contribution; <sup>&#42;</sup> corresponding author*** <br>
-⭐ <a href="https://scholar.google.com/citations?user=ykye0_QAAAAJ" target="_blank" rel="noopener"><strong>Google Scholar</strong> <span id="total_cit" hidden></span><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&amp;logo=Google%20Scholar&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations" alt="Google Scholar citations" style="vertical-align: middle;"><span class="citation-fallback" style="font-size: 0.85em; background: #e5f2ff; color: #23445c; padding: 2px 6px; border-radius: 3px;">437 citations · 2026-12-22</span></a>
+⭐ <a href="https://scholar.google.com/citations?user=ykye0_QAAAAJ" target="_blank" rel="noopener"><strong>Google Scholar:</strong>&nbsp;<span id="total_cit" hidden></span><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&amp;logo=Google%20Scholar&amp;labelColor=f6f6f6&amp;color=9cf&amp;style=flat&amp;label=citations" alt="Google Scholar citations" style="vertical-align: middle;"><span class="citation-fallback" style="font-size: 0.85em; background: #e5f2ff; color: #23445c; padding: 2px 6px; border-radius: 3px;">437 citations · Dec 22, 2026</span></a>
 
 1️⃣**Peer-Reviewed Journal Articles (First Author):**   
 
