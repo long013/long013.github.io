@@ -9,8 +9,8 @@ main:
   - title: "News"
     url: "#-news"
 
-  - title: "Work Experiences"
-    url: "#-work-experiences"
+  - title: "Professional Experience"
+    url: "#-professional-experience"
   
   - title: "Education"
     url: "#-education"
@@ -42,8 +42,8 @@ main:
   - title: "Mentoring Experience"
     url: "#-mentoring-experience"
 
-  - title: "Academic Services"
-    url: "#-academic-services"
+  - title: "Academic Service"
+    url: "#-academic-service"
 
   - title: "Skills"
     url: "#-skills"

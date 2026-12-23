@@ -1,0 +1,11 @@
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">{{ include.journal | escape }}</div>
+      <img src="https://github.com/user-attachments/assets/{{ include.image }}" alt="Graphical summary from {{ include.journal | escape }}" width="100%" loading="lazy">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    {{ include.body | markdownify }}
+  </div>
+</div>

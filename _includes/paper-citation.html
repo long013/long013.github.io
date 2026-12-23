@@ -1,0 +1,7 @@
+{%- assign article = include.paper -%}
+{%- capture title_link -%}[**{{ article.title }}**](https://doi.org/{{ article.doi }}){%- endcapture -%}
+{%- if include.news -%}
+***{{ article.journal }} ({{ article.metrics }})***: {{ title_link }}
+{%- else -%}
+({{ article.year }}). {{ title_link }}. In: ***{{ article.journal }} ({{ article.metrics }}{% if article.kind %}; {{ article.kind }}{% endif %})***, {{ article.volume }}. DOI: {{ article.doi }}
+{%- endif -%}

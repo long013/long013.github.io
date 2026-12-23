@@ -1,19 +1,49 @@
 <script>
-    $(document).ready(function () {
-        {% if site.google_scholar_stats_use_cdn %}
-        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
-        {% else %}
-        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
-        {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var totalCitation = data['citedby']
-            document.getElementById('total_cit').innerHTML = totalCitation;
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
-            });
-        });
-    })
+(function () {
+  const badge = document.getElementById('scholar-metrics');
+  if (!badge) return;
+  const date = badge.querySelector('time');
+  const fields = ['citedby', 'hindex', 'i10index'];
+  const values = ['total_cit', 'h-index', 'i10-index'].map(id => document.getElementById(id));
+  {% if site.google_scholar_stats_use_cdn %}
+  const url = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@google-scholar-stats/gs_data.json';
+  {% else %}
+  const url = 'https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json';
+  {% endif %}
+  const cacheKey = 'scholar:{{ site.repository }}';
+  let latest = Date.parse(date.dateTime + 'T00:00:00+08:00');
+
+  function display(data) {
+    if (!data || typeof data.updated !== 'string') return false;
+    const timestamp = Date.parse(data.updated);
+    if (!Number.isFinite(timestamp) || timestamp < latest || timestamp > Date.now() + 300000) return false;
+    if (!fields.every(key => Number.isSafeInteger(data[key]) && data[key] >= 0) || !data.citedby) return false;
+    if (data.hindex ** 2 > data.citedby || 10 * data.i10index > data.citedby) return false;
+    const day = new Date(timestamp + 8 * 3600000).toISOString().slice(0, 10);
+    latest = timestamp;
+    date.dateTime = day;
+    date.textContent = day.replace(/-/g, '/');
+    fields.forEach((key, i) => { values[i].textContent = data[key]; });
+    badge.querySelector('a').title = 'Google Scholar · ' + date.textContent + ' (Beijing time)';
+    return true;
+  }
+
+  async function refresh() {
+    try {
+      const response = await fetch(url, { cache: 'no-store' });
+      if (!response.ok) return;
+      const data = await response.json();
+      if (display(data)) {
+        const { updated, citedby, hindex, i10index } = data;
+        localStorage.setItem(cacheKey, JSON.stringify({ updated, citedby, hindex, i10index }));
+      }
+    } catch (error) {
+      /* Keep the latest complete figures when offline or storage is disabled. */
+    }
+  }
+
+  try { display(JSON.parse(localStorage.getItem(cacheKey))); } catch (error) { /* Storage unavailable. */ }
+  refresh();
+  setInterval(refresh, 3600000);
+}());
 </script>

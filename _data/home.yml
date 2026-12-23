@@ -1,0 +1,223 @@
+# Shared facts for News and the detailed sections in _pages/about.md.
+# Dates use MM/YYYY. The announcement month can precede the journal issue year.
+# Keep display text and destinations together in each Markdown link.
+papers:
+  briefing:
+    title: "Upcycling of food waste and food processing by-products into animal feed is not a panacea"
+    journal: "Nature Food"
+    metrics: "SCI Q1; IF=24.7"
+    kind: "featured research briefing"
+    year: "2025"
+    volume: "6(9), 835–836"
+    doi: "10.1038/s43016-025-01235-7"
+    announced: "09/2025"
+
+  rebound:
+    title: "Rebound effects may undermine the benefits of upcycling food waste and food processing by-products as animal feed in China"
+    journal: "Nature Food"
+    metrics: "SCI Q1; IF=24.7"
+    kind: "research article"
+    year: "2025"
+    volume: "6(9), 881–891"
+    doi: "10.1038/s43016-025-01219-7"
+    announced: "08/2025"
+
+  transformation:
+    title: "Exploring sustainable food system transformation options in China: An integrated environmental-economic modelling approach based on the applied general equilibrium framework"
+    journal: "Sustainable Production and Consumption"
+    metrics: "SCI & SSCI Q1; IF=9.2"
+    year: "2024"
+    volume: "51, 42–54"
+    doi: "10.1016/j.spc.2024.09.004"
+    announced: "09/2024"
+
+  pig_production:
+    title: "Mitigation of multiple environmental footprints for China’s pig production using different land use strategies"
+    journal: "Environmental Science & Technology"
+    metrics: "SCI Q1; IF=12.2"
+    year: "2021"
+    volume: "55(8), 4440–4451"
+    doi: "10.1021/acs.est.0c08359"
+    announced: "04/2021"
+
+  pork:
+    title: "Lower pork consumption and technological change in feed production can reduce the pork supply chain environmental footprint in China"
+    journal: "Nature Food"
+    metrics: "SCI Q1; IF=24.7"
+    year: "2023"
+    volume: "4(1), 74–83"
+    doi: "10.1038/s43016-022-00640-6"
+    announced: "12/2022"
+
+  phosphorus:
+    title: "Relationships between livestock density and soil phosphorus contents – County and farm level analyses"
+    journal: "Catena"
+    metrics: "SCI Q1; IF=6.6"
+    year: "2023"
+    volume: "222, 106817"
+    doi: "10.1016/j.catena.2022.106817"
+
+  low_protein:
+    title: "Decision-making environment of low-protein animal feeding in dairy and poultry farms in China"
+    journal: "Nutrient Cycling in Agroecosystems"
+    metrics: "SCI Q2; IF=3.2"
+    year: "2023"
+    volume: "127(1), 85–96"
+    doi: "10.1007/s10705-023-10295-9"
+
+  nutrients:
+    title: "Nutrient use efficiency of intensive dairy farms in China – Current situation and analyses of options for improvement"
+    journal: "Agricultural Systems"
+    metrics: "SCI Q1; IF=6.2"
+    year: "2022"
+    volume: "203, 103495"
+    doi: "10.1016/j.agsy.2022.103495"
+
+  cooperation:
+    title: "Cooperation between specialized livestock and crop farms can reduce environmental footprints and increase net profits in livestock production"
+    journal: "Journal of Environmental Management"
+    metrics: "SCI Q2; IF=9.2"
+    year: "2022"
+    volume: "302, 113960"
+    doi: "10.1016/j.jenvman.2021.113960"
+
+  acidifiers:
+    title: "Dietary acidifiers as an alternative to antibiotics for promoting pig growth performance: A systematic review and meta-analysis"
+    journal: "Animal Feed Science and Technology"
+    metrics: "SCI Q2; IF=3.2"
+    year: "2022"
+    volume: "289, 115320"
+    doi: "10.1016/j.anifeedsci.2022.115320"
+    announced: "07/2022"
+
+  manure:
+    title: "Operational costs and neglect of end-users are the main barriers to improving manure treatment in intensive livestock farms"
+    journal: "Journal of Cleaner Production"
+    metrics: "SCI Q1; IF=10.7"
+    year: "2021"
+    volume: "289, 125149"
+    doi: "10.1016/j.jclepro.2020.125149"
+
+  dietary:
+    title: "Can dietary manipulations improve the productivity of pigs with lower environmental and economic cost? A global meta-analysis"
+    journal: "Agriculture, Ecosystems & Environment"
+    metrics: "SCI Q1; IF=7.7"
+    year: "2020"
+    volume: "289, 106748"
+    doi: "10.1016/j.agee.2019.106748"
+    announced: "02/2020"
+
+meetings:
+  geography:
+    date: "08/2026"
+    link: "[International Summer School on Geography and Sustainability](https://igu-geosus.org/pages/telecoupling-summer-school.html)"
+    location: "Beijing, China"
+    host: "Michigan State University, University of Hong Kong & Beijing Normal University"
+
+  aaea:
+    date: "07/2026"
+    link: "[2026 Agricultural & Applied Economics Association (AAEA) Annual Meeting](https://www.aaea.org/meetings/2026-aaea-annual-meeting)"
+    location: "Kansas City, Missouri, the United States"
+
+  wcere:
+    date: "07/2026"
+    link: "[7th World Congress of Environmental and Resource Economists (WCERE)](https://wcere2026.org/)"
+    location: "Carcavelos, Portugal"
+
+  ifama:
+    date: "06/2026"
+    link: "[International Food and Agribusiness Management Association (IFAMA) 2026 World Conference](https://www.ifama.org/IFAMA-2026)"
+    location: "Cork, Ireland"
+
+  lamasus:
+    date: "06/2026"
+    link: "[Land Management for Sustainability (LAMASUS) Summer School 2026](https://www.lamasus.eu/lamasus-brightspace-summer-school-2026/)"
+    location: "Laxenburg, Austria"
+    host: "International Institute for Applied Systems Analysis (IIASA)"
+
+  bonn:
+    date: "08/2025"
+    link: "[XVIII European Association of Agricultural Economists (EAAE) Congress](https://www.ilr1.uni-bonn.de/eaaecongress2025/en)"
+    location: "Bonn, Germany"
+
+  deare:
+    date: "02/2025"
+    link: "[4th Dutch Environmental and Resource Economics (DEARE) Day workshop](https://www.wur.nl/en/activity/deare-day-2025-2.htm)"
+    location: "Wageningen, the Netherlands"
+
+  leuven:
+    date: "07/2024"
+    link: "[29th Annual Conference of the European Association of Environmental and Resource Economists (EAERE)](http://www.eaere-conferences.org/index.php?y=2024)"
+    location: "Leuven, Belgium"
+
+  ecgic:
+    date: "06/2024"
+    link: "[III Economy for the Common Good International Conference (ECGIC)](https://www.wetsus.nl/ecgic-2024/)"
+    location: "Leeuwarden, Fryslân, the Netherlands"
+
+  rennes:
+    date: "08/2023"
+    link: "[XVII European Association of Agricultural Economists (EAAE) Congress](https://eaae2023.colloque.inrae.fr/)"
+    location: "Rennes, France"
+
+  graz:
+    date: "07/2023"
+    link: "[European Association of Environmental and Resource Economists (EAERE) Summer School 2023](https://eaere-summer-school.uni-graz.at/en/summer-schools-2021-23/)"
+    location: "Graz, Austria"
+    host: "University of Graz"
+
+awards:
+  general:
+    date: "11/2026"
+    link: "[China Postdoctoral Science Foundation General Grant](https://www.chinapostdoctor.org.cn/article?inid=4dc3d6ca-fb53-46e6-a321-1a733aec1f8e&catid=8c892b1c-4ade-4a5f-9a87-5e736cb5e9f9)"
+    note: "CNY 80,000; in charge"
+
+  best_paper:
+    date: "06/2026"
+    link: "[Best Paper Award, First Place](https://www.linkedin.com/feed/update/urn:li:activity:7475515360184664064/)"
+    note: "440+ papers"
+
+  boya:
+    date: "12/2025"
+    link: "[Boya Postdoctoral Fellowship](https://postdocs.pku.edu.cn/tzgg/23e7ff5c7223496eb014f454d49c43db.htm)"
+    note: "380 fellowships each year"
+
+  junior:
+    date: "07/2024"
+    link: "[Junior Researcher Grant](https://www.wur.nl/en/education-programmes/phd-programme/graduate-schools/wageningen-school-of-social-sciences/phd-candidates/phd-grants.htm)"
+    note: "EUR 4,000; in charge"
+
+  travel:
+    date: "06/2023"
+    link: "[Travel Grant](https://www.wur.nl/en/value-creation-cooperation/benefactors/information-for-applicants/leb-foundation.htm)"
+    note: "EUR 750; in charge"
+
+  research:
+    date: "12/2020"
+    link: "[Research Grant](https://www.wur.nl/en/education/phd-programme/agd-phd-programme)"
+    note: "EUR 8,300; in charge"
+
+  csc:
+    date: "12/2020"
+    link: "[Full PhD Scholarship](https://www.csc.edu.cn/)"
+
+  thesis:
+    date: "08/2020"
+    link: "[Excellent Master’s Thesis Award](http://www.cspnf.org.cn/col/col6234/art/2023/art_5b7c45c2a7f94e8db4f02b8eb60191d9.html)"
+    note: "top 1% of master’s theses in China"
+
+study:
+  defence: "01/2026"
+
+  davis_start: "10/2024"
+
+  davis_end: "01/2025"
+
+talks:
+  leakage: "Emission leakages through trade-induced land use changes may undermine the emission mitigation effectiveness of dietary shifting and afforestation policy in China"
+
+  feeding: "Quantifying the environmental and economic impacts of feeding China’s monogastric livestock with food waste: A general equilibrium approach"
+
+  integrated: "Integrated environmental-economic modelling of sustainable food systems in China"
+
+  policy: "Food system environmental policy analysis and method application"
